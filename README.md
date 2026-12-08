@@ -45,9 +45,7 @@ It runs in the macOS sandbox, so it can only open the Lightroom library you choo
 
 ## Installing
 
-> **No release yet.** The first signed build isn't out. Until it is, you can [build it yourself](#building-it-yourself).
-
-Once there is one: download the latest `StarSync.dmg` from [Releases](../../releases), open it, and drag StarSync to your Applications folder. It's signed and notarized, so it opens without any warnings.
+Get StarSync from the [Mac App Store](https://apps.apple.com/us/app/starsync-ratings-to-photos/id6836393023?mt=12). It's free.
 
 The first time you run it, StarSync asks for access to your Photos library, then asks you to choose your Lightroom library. It remembers both.
 
